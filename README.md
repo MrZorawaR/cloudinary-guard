@@ -301,11 +301,11 @@ SUPABASE_SERVICE_ROLE_KEY=
 
 ## Performance & Cost Guarantees
 
-✔ No unexpected Cloudinary bills
-✔ Predictable transformation usage
-✔ Optimized LCP & CLS
-✔ Safe for 10k+ images
-✔ Production-ready by design
+* ✔ No unexpected Cloudinary bills
+* ✔ Predictable transformation usage
+* ✔ Optimized LCP & CLS
+* ✔ Safe for 10k+ images
+* ✔ Production-ready by design
 
 ---
 
